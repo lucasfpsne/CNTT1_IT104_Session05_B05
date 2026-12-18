@@ -32,32 +32,32 @@
         <p>Điền thông tin tài khoản và đơn hàng, rồi bấm Đặt mua.</p>
         <form action="/dat-mua" method="post">
           <p>
-            <label for="ho-ten" >Họ tên :</label>
+            <label for="ho-ten" >Họ tên</label>
             <br>
-            <input type="text" id="ho-ten" name="ho_ten" minlength="2" placeholder="Nguyễn Văn A" required>
+            <input type="text" id="ho-ten" name="ho_ten" minlength="2" placeholder="Ví dụ : Lê Minh Thảo" required>
           </p>
           <p>
-            <label for="email">Email :</label>
+            <label for="email">Email</label>
             <br>
             <input type="email" id="email" name="email" placeholder="ten@example.com" required>
           </p>
           <p>
-            <label for="mat-khau">Mật khẩu :</label>
+            <label for="mat-khau">Mật khẩu</label>
             <br>
             <input type="password" id="mat-khau" name="mat_khau" minlength="8" required>
           </p>
           <p>
-            <label for="so-dien-thoai">Số điện thoại :</label>
+            <label for="so-dien-thoai">Số điện thoại</label>
             <br>
             <input type="tel" id="so-dien-thoai" name="so_dien_thoai" pattern="0[0-9]{9}" placeholder="0912345678" required>
           </p>
           <p>
-            <label for="so-luong">Số lượng :</label>
+            <label for="so-luong">Số lượng</label>
             <br>
             <input type="number" id="so-luong" name="so_luong" min="1" max="3" value="1" required>
           </p>
           <p>
-            <label for="ngay-nhan">Ngày nhận hàng :</label>
+            <label for="ngay-nhan">Ngày nhận hàng</label>
             <br>
             <input type="date" id="ngay-nhan" name="ngay_nhan" required>
           </p>
@@ -97,7 +97,7 @@
           <p>
             <label for="ghi-chu">Ghi chú giao hàng :</label>
             <br>
-            <textarea id="ghi-chu" name="ghi_chu" maxlength="200" placeholder="gọi trước khi giao 15 phút"></textarea>
+            <textarea id="ghi-chu" name="ghi_chu" maxlength="200" placeholder="Ví dụ: gọi trước khi giao 15 phút"></textarea>
           </p>
           <button type="submit">Đặt mua</button>
           <br>
